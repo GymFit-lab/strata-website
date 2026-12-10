@@ -1,0 +1,13 @@
+{
+  "name": "strata-logistics-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scroll-driven logistics website: static site plus one Vercel function for the quote form.",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
